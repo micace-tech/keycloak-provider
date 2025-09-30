@@ -1,0 +1,9 @@
+{
+    "mappers": [
+        {
+            "name": "Micace Organization ID Mapper",
+            "fileName": "auto-organization-id-mapper.js",
+            "description": "Tu dong them ID cua Organization vao token."
+        }
+    ]
+}
